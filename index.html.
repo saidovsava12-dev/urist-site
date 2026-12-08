@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Право и Защита — Юридические услуги</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1424;
+    color: #fff;
+    line-height: 1.6;
+}
+
+:root {
+    --gold: #c9a45c;
+    --dark: #0b1424;
+    --card: #142239;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    padding: 25px 0;
+    border-bottom: 1px solid #29364a;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    padding: 110px 0;
+    text-align: center;
+    background: linear-gradient(#0b1424e8, #0b1424f5),
+    radial-gradient(circle at center, #263c5c, #0b1424);
+}
+
+.hero h1 {
+    font-size: clamp(34px, 6vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #c3cbd8;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 30px;
+    background: var(--gold);
+    color: #101827;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #e0bd7c;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #aeb9c9;
+    margin-bottom: 45px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.service {
+    background: var(--card);
+    padding: 30px;
+    border: 1px solid #293c57;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.service:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.number {
+    color: var(--gold);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.service h3 {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.service p {
+    color: #b8c3d3;
+    font-size: 14px;
+}
+
+.about, .contact {
+    background: #101e32;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: #c1cad7;
+    margin-top: 20px;
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.advantage {
+    text-align: center;
+    padding: 20px;
+}
+
+.advantage strong {
+    color: var(--gold);
+    display: block;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.advantage p {
+    color: #b8c3d3;
+    font-size: 14px;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background: var(--card);
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #293c57;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 17px;
+    background: #0b1424;
+    border: 1px solid #34445c;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+}
+
+.contact-box textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-box button {
+    width: 100%;
+    font-size: 16px;
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 30px;
+    color: #c1cad7;
+}
+
+.contact-info a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer {
+    padding: 30px 0;
+    text-align: center;
+    color: #8997aa;
+    font-size: 13px;
+    border-top: 1px solid #29364a;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .contact-box {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+    <div class="logo">ПРАВО И ЗАЩИТА</div>
+    <div>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+    </div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="container">
+    <h1>Юридическая помощь<br>
+    <span>в сложных ситуациях</span></h1>
+
+    <p>
+    Профессиональная правовая поддержка,
+    консультации и защита ваших интересов.
+    Помогаем разобраться в юридических вопросах
+    и найти решение.
+    </p>
+
+    <a href="#contacts" class="btn">
+        Получить консультацию
+    </a>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+    <h2 class="section-title">Наши услуги</h2>
+    <p class="section-subtitle">
+        Комплексная юридическая поддержка
+        по различным направлениям
+    </p>
+
+    <div class="services">
+
+        <div class="service">
+            <div class="number">01</div>
+            <h3>Семейное право</h3>
+            <p>Консультации по вопросам развода,
+            раздела имущества, алиментов
+            и семейных споров.</p>
+        </div>
+
+        <div class="service">
+            <div class="number">02</div>
+            <h3>Наследственные дела</h3>
+            <p>Помощь в вопросах наследования,
+            оформления документов и разрешения
+            наследственных споров.</p>
+        </div>
+
+        <div class="service">
+            <div class="number">03</div>
+            <h3>Гражданские споры</h3>
+            <p>Правовая помощь при спорах
+            между гражданами, взыскании долгов
+            и защите интересов.</p>
+        </div>
+
+        <div class="service">
+            <div class="number">04</div>
+            <h3>Недвижимость</h3>
+            <p>Юридическое сопровождение сделок,
+            проверка документов и консультации
+            по вопросам недвижимости.</p>
+        </div>
+
+        <div class="service">
+            <div class="number">05</div>
+            <h3>Трудовое право</h3>
+            <p>Консультации по трудовым спорам,
+            увольнениям, выплатам и защите
+            трудовых прав.</p>
+        </div>
+
+        <div class="service">
+            <div class="number">06</div>
+            <h3>Юридические консультации</h3>
+            <p>Разбор правовых ситуаций,
+            анализ документов и рекомендации
+            по дальнейшим действиям.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+<div class="about-content">
+
+    <h2 class="section-title">О нашей работе</h2>
+
+    <p>
+    Мы стремимся предоставлять понятную
+    и качественную юридическую помощь.
+    Каждый вопрос рассматривается индивидуально,
+    с вниманием к деталям и обстоятельствам дела.
+    </p>
+
+    <p>
+    Наша задача — помочь клиенту разобраться
+    в ситуации, оценить возможные решения
+    и выбрать подходящий путь защиты интересов.
+    </p>
+
+    <div class="advantages">
+        <div class="advantage">
+            <strong>Индивидуально</strong>
+            <p>Внимание к каждой ситуации</p>
+        </div>
+
+        <div class="advantage">
+            <strong>Понятно</strong>
+            <p>Объясняем юридические вопросы простым языком</p>
+        </div>
+
+        <div class="advantage">
+            <strong>Ответственно</strong>
+            <p>Внимательно работаем с документами</p>
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<section class="contact" id="contacts">
+<div class="container">
+
+    <h2 class="section-title">Свяжитесь с нами</h2>
+
+    <p class="section-subtitle">
+    Оставьте заявку, чтобы обсудить
+    ваш юридический вопрос.
+    </p>
+
+    <div class="contact-box">
+        <form id="contactForm">
+
+            <input type="text" id="name"
+            placeholder="Ваше имя" required>
+
+            <input type="tel" id="phone"
+            placeholder="Ваш телефон" required>
+
+            <textarea id="message"
+            placeholder="Опишите ваш вопрос" required></textarea>
+
+            <button type="submit" class="btn">
+                Отправить заявку
+            </button>
+
+        </form>
+    </div>
+
+    <div class="contact-info">
+        <p>Телефон:
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+
+        <p>Email:
+        <a href="mailto:info@example.ru">info@example.ru</a></p>
+
+        <p>Город: Укажите ваш город</p>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+    © 2026 ПРАВО И ЗАЩИТА.
+    Информация на сайте носит ознакомительный характер.
+</div>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const message = document.getElementById("message").value;
+
+    const email = "info@example.ru";
+
+    const subject = encodeURIComponent("Заявка с сайта");
+    const body = encodeURIComponent(
+        "Имя: " + name +
+        "\nТелефон: " + phone +
+        "\nВопрос: " + message
+    );
+
+    window.location.href =
+        "mailto:" + email +
+        "?subject=" + subject +
+        "&body=" + body;
+});
+</script>
+
+</body>
+</html>
